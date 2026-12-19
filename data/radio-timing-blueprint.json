@@ -1,0 +1,2917 @@
+{
+  "source_manifests": {
+    "20261107T224717767126Z-chained-four-witness-round": "f34985e5e7b514ef69e941373a88381672b8adaccc35b1790420b9ad988766d1",
+    "20261107T224843672612Z-chained-four-witness-round": "cdb0a14112a6fd6af029edcd7d19ef2db8a44dcc626fb709f2c905a1aceb94b9",
+    "20261107T225009243331Z-chained-four-witness-round": "42fefe53909b0ac660bcb8162177875319a2188f0224b6bc4d102bfc678fcd8f",
+    "20261107T225134916269Z-chained-four-witness-round": "b842db8084916f2be833c633d8c0f23bf6a1a2552dcffd557b737588246f31f0",
+    "20261107T225300888537Z-chained-four-witness-round": "d625ce55572f074ad17ad44b1d53f773f73336e0a4f4fedb78e979dedc044959",
+    "20261107T225426895062Z-chained-four-witness-round": "2a2cd8d9a34512f50cb66042f4d740cb4c5bbd18c09edfd1d9e7ade93542d95f"
+  },
+  "source_session": "20261107T224650888542Z-location-session-v3-honest",
+  "exchanges": [
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127762975,
+        "reply_b": 127826436,
+        "round_a": 127827425,
+        "round_b": 127763647
+      },
+      "nominal_tof_ns": 6.4983704195030505,
+      "aligned_nominal_m": 1.9481624410573108,
+      "vendor_m": 1.95,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127763400,
+        "reply_b": 127825993,
+        "round_a": 127827000,
+        "round_b": 127764103
+      },
+      "nominal_tof_ns": 6.690100140152241,
+      "aligned_nominal_m": 2.005641565282385,
+      "vendor_m": 2.0,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127763501,
+        "reply_b": 127825910,
+        "round_a": 127826899,
+        "round_b": 127764189
+      },
+      "nominal_tof_ns": 6.560991045793753,
+      "aligned_nominal_m": 1.9669356325344998,
+      "vendor_m": 1.97,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127762520,
+        "reply_b": 127826891,
+        "round_a": 127827880,
+        "round_b": 127763202
+      },
+      "nominal_tof_ns": 6.537501005352421,
+      "aligned_nominal_m": 1.9598934955720737,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127764380,
+        "reply_b": 127825010,
+        "round_a": 127826020,
+        "round_b": 127765042
+      },
+      "nominal_tof_ns": 6.541392838093696,
+      "aligned_nominal_m": 1.961060237675705,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127765036,
+        "reply_b": 127824365,
+        "round_a": 127825364,
+        "round_b": 127765728
+      },
+      "nominal_tof_ns": 6.615774900437745,
+      "aligned_nominal_m": 1.9833594189769368,
+      "vendor_m": 1.98,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127765430,
+        "reply_b": 127824340,
+        "round_a": 127824970,
+        "round_b": 127766222
+      },
+      "nominal_tof_ns": 5.563735130014914,
+      "aligned_nominal_m": 1.6679658302881206,
+      "vendor_m": 1.67,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127762423,
+        "reply_b": 127827002,
+        "round_a": 127827977,
+        "round_b": 127763411
+      },
+      "nominal_tof_ns": 7.68027001142103,
+      "aligned_nominal_m": 2.302487024827599,
+      "vendor_m": 2.3,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127762035,
+        "reply_b": 127827391,
+        "round_a": 127828365,
+        "round_b": 127763102
+      },
+      "nominal_tof_ns": 7.985525918557409,
+      "aligned_nominal_m": 2.3940004435470335,
+      "vendor_m": 2.39,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127762799,
+        "reply_b": 127826615,
+        "round_a": 127827601,
+        "round_b": 127763787
+      },
+      "nominal_tof_ns": 7.723296725360778,
+      "aligned_nominal_m": 2.3153861091592587,
+      "vendor_m": 2.31,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127765321,
+        "reply_b": 127824080,
+        "round_a": 127825079,
+        "round_b": 127766349
+      },
+      "nominal_tof_ns": 7.930683880593779,
+      "aligned_nominal_m": 2.3775592141841875,
+      "vendor_m": 2.37,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127761699,
+        "reply_b": 127827745,
+        "round_a": 127828701,
+        "round_b": 127762727
+      },
+      "nominal_tof_ns": 7.7624926251611335,
+      "aligned_nominal_m": 2.327136744303929,
+      "vendor_m": 2.33,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127762019,
+        "reply_b": 127827397,
+        "round_a": 127828381,
+        "round_b": 127763005
+      },
+      "nominal_tof_ns": 7.707646733118038,
+      "aligned_nominal_m": 2.3106943595171265,
+      "vendor_m": 2.31,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127764296,
+        "reply_b": 127825607,
+        "round_a": 127826104,
+        "round_b": 127765176
+      },
+      "nominal_tof_ns": 5.387884627014935,
+      "aligned_nominal_m": 1.6152471757532205,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127762223,
+        "reply_b": 127827680,
+        "round_a": 127828177,
+        "round_b": 127763112
+      },
+      "nominal_tof_ns": 5.4231304891544365,
+      "aligned_nominal_m": 1.625813619398351,
+      "vendor_m": 1.62,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127764928,
+        "reply_b": 127824982,
+        "round_a": 127825472,
+        "round_b": 127765827
+      },
+      "nominal_tof_ns": 5.434851121507566,
+      "aligned_nominal_m": 1.6293273765808098,
+      "vendor_m": 1.63,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127763071,
+        "reply_b": 127826847,
+        "round_a": 127827329,
+        "round_b": 127763952
+      },
+      "nominal_tof_ns": 5.333139463203831,
+      "aligned_nominal_m": 1.598834988530677,
+      "vendor_m": 1.6,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127765017,
+        "reply_b": 127824897,
+        "round_a": 127825383,
+        "round_b": 127765904
+      },
+      "nominal_tof_ns": 5.3722425884532115,
+      "aligned_nominal_m": 1.6105578105646705,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224717767126Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 1,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127764106,
+        "reply_b": 127825806,
+        "round_a": 127826294,
+        "round_b": 127764980
+      },
+      "nominal_tof_ns": 5.329202073226265,
+      "aligned_nominal_m": 1.597654588711198,
+      "vendor_m": 1.6,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127762923,
+        "reply_b": 127826465,
+        "round_a": 127827477,
+        "round_b": 127763607
+      },
+      "nominal_tof_ns": 6.635297123164452,
+      "aligned_nominal_m": 1.9892120341138,
+      "vendor_m": 1.98,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127763381,
+        "reply_b": 127826036,
+        "round_a": 127827019,
+        "round_b": 127764052
+      },
+      "nominal_tof_ns": 6.470991580158009,
+      "aligned_nominal_m": 1.9399544715128738,
+      "vendor_m": 1.94,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127765380,
+        "reply_b": 127824023,
+        "round_a": 127825020,
+        "round_b": 127766052
+      },
+      "nominal_tof_ns": 6.529686658389522,
+      "aligned_nominal_m": 1.9575508132884012,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127761348,
+        "reply_b": 127828062,
+        "round_a": 127829052,
+        "round_b": 127762026
+      },
+      "nominal_tof_ns": 6.525747334532944,
+      "aligned_nominal_m": 1.9563698337065798,
+      "vendor_m": 1.95,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127761465,
+        "reply_b": 127827938,
+        "round_a": 127828935,
+        "round_b": 127762135
+      },
+      "nominal_tof_ns": 6.521820638889681,
+      "aligned_nominal_m": 1.9551926399678676,
+      "vendor_m": 1.95,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127762367,
+        "reply_b": 127827033,
+        "round_a": 127828033,
+        "round_b": 127763042
+      },
+      "nominal_tof_ns": 6.553131753958789,
+      "aligned_nominal_m": 1.9645794761171567,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127763174,
+        "reply_b": 127826607,
+        "round_a": 127827226,
+        "round_b": 127763893
+      },
+      "nominal_tof_ns": 5.235035426437704,
+      "aligned_nominal_m": 1.5694241382088374,
+      "vendor_m": 1.57,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127763960,
+        "reply_b": 127825420,
+        "round_a": 127826440,
+        "round_b": 127764939
+      },
+      "nominal_tof_ns": 7.821068935817837,
+      "aligned_nominal_m": 2.3446974804562735,
+      "vendor_m": 2.34,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127763999,
+        "reply_b": 127825376,
+        "round_a": 127826401,
+        "round_b": 127764983
+      },
+      "nominal_tof_ns": 7.860194088070319,
+      "aligned_nominal_m": 2.3564269060196694,
+      "vendor_m": 2.36,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127765054,
+        "reply_b": 127824313,
+        "round_a": 127825346,
+        "round_b": 127766040
+      },
+      "nominal_tof_ns": 7.899315070755285,
+      "aligned_nominal_m": 2.3681550815781707,
+      "vendor_m": 2.36,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127762022,
+        "reply_b": 127827398,
+        "round_a": 127828378,
+        "round_b": 127762991
+      },
+      "nominal_tof_ns": 7.625471011964572,
+      "aligned_nominal_m": 2.2860586980846063,
+      "vendor_m": 2.28,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127762158,
+        "reply_b": 127827231,
+        "round_a": 127828242,
+        "round_b": 127763142
+      },
+      "nominal_tof_ns": 7.805430581144251,
+      "aligned_nominal_m": 2.3400092196696036,
+      "vendor_m": 2.34,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127764389,
+        "reply_b": 127825030,
+        "round_a": 127826011,
+        "round_b": 127765394
+      },
+      "nominal_tof_ns": 7.7702671660493,
+      "aligned_nominal_m": 2.329467493026614,
+      "vendor_m": 2.33,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127764407,
+        "reply_b": 127825498,
+        "round_a": 127825993,
+        "round_b": 127765296
+      },
+      "nominal_tof_ns": 5.4152811286781715,
+      "aligned_nominal_m": 1.6234604403274433,
+      "vendor_m": 1.62,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127764414,
+        "reply_b": 127825498,
+        "round_a": 127825986,
+        "round_b": 127765289
+      },
+      "nominal_tof_ns": 5.333111872572945,
+      "aligned_nominal_m": 1.598826717067626,
+      "vendor_m": 1.6,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127764508,
+        "reply_b": 127825410,
+        "round_a": 127825892,
+        "round_b": 127765405
+      },
+      "nominal_tof_ns": 5.395736886335512,
+      "aligned_nominal_m": 1.6176012238757895,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127765484,
+        "reply_b": 127824422,
+        "round_a": 127824916,
+        "round_b": 127766366
+      },
+      "nominal_tof_ns": 5.383962685960837,
+      "aligned_nominal_m": 1.6140714074044813,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127763964,
+        "reply_b": 127825935,
+        "round_a": 127826436,
+        "round_b": 127764853
+      },
+      "nominal_tof_ns": 5.438755840374861,
+      "aligned_nominal_m": 1.6304979818478351,
+      "vendor_m": 1.63,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T224843672612Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 2,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127765031,
+        "reply_b": 127824884,
+        "round_a": 127825369,
+        "round_b": 127765919
+      },
+      "nominal_tof_ns": 5.372244242833893,
+      "aligned_nominal_m": 1.6105583065355218,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127763199,
+        "reply_b": 127826204,
+        "round_a": 127827201,
+        "round_b": 127763875
+      },
+      "nominal_tof_ns": 6.545318875067603,
+      "aligned_nominal_m": 1.9622372339503118,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127762448,
+        "reply_b": 127826915,
+        "round_a": 127827952,
+        "round_b": 127763119
+      },
+      "nominal_tof_ns": 6.682204897026521,
+      "aligned_nominal_m": 2.0032746309392175,
+      "vendor_m": 2.0,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127764718,
+        "reply_b": 127824677,
+        "round_a": 127825682,
+        "round_b": 127765385
+      },
+      "nominal_tof_ns": 6.5414056434571295,
+      "aligned_nominal_m": 1.9610640766270846,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127763887,
+        "reply_b": 127825506,
+        "round_a": 127826513,
+        "round_b": 127764566
+      },
+      "nominal_tof_ns": 6.596181678272161,
+      "aligned_nominal_m": 1.977485518743776,
+      "vendor_m": 1.98,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127762768,
+        "reply_b": 127826631,
+        "round_a": 127827632,
+        "round_b": 127763440
+      },
+      "nominal_tof_ns": 6.545306798446357,
+      "aligned_nominal_m": 1.962233613470344,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127764662,
+        "reply_b": 127824743,
+        "round_a": 127825738,
+        "round_b": 127765336
+      },
+      "nominal_tof_ns": 6.529683202913474,
+      "aligned_nominal_m": 1.957549777362743,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127765478,
+        "reply_b": 127824139,
+        "round_a": 127824922,
+        "round_b": 127766618
+      },
+      "nominal_tof_ns": 7.5240763593428195,
+      "aligned_nominal_m": 2.2556613459470753,
+      "vendor_m": 2.25,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127762361,
+        "reply_b": 127827169,
+        "round_a": 127828039,
+        "round_b": 127763392
+      },
+      "nominal_tof_ns": 7.437841064268769,
+      "aligned_nominal_m": 2.22980865487047,
+      "vendor_m": 2.23,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 6,
+      "peer_sequence": 7,
+      "intervals_ticks": {
+        "reply_a": 127764400,
+        "reply_b": 127825171,
+        "round_a": 127826000,
+        "round_b": 127765594
+      },
+      "nominal_tof_ns": 7.915346289706117,
+      "aligned_nominal_m": 2.372961120112177,
+      "vendor_m": 2.37,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127763174,
+        "reply_b": 127826293,
+        "round_a": 127827226,
+        "round_b": 127764152
+      },
+      "nominal_tof_ns": 7.476850104522675,
+      "aligned_nominal_m": 2.2415032709324096,
+      "vendor_m": 2.24,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127764430,
+        "reply_b": 127824988,
+        "round_a": 127825970,
+        "round_b": 127765417
+      },
+      "nominal_tof_ns": 7.703736856392062,
+      "aligned_nominal_m": 2.3095222079629694,
+      "vendor_m": 2.31,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127764318,
+        "reply_b": 127825083,
+        "round_a": 127826082,
+        "round_b": 127765333
+      },
+      "nominal_tof_ns": 7.879810053107698,
+      "aligned_nominal_m": 2.3623076243942673,
+      "vendor_m": 2.36,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127765542,
+        "reply_b": 127823885,
+        "round_a": 127824858,
+        "round_b": 127766571
+      },
+      "nominal_tof_ns": 7.832895041628359,
+      "aligned_nominal_m": 2.3482428577857783,
+      "vendor_m": 2.35,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127765533,
+        "reply_b": 127823883,
+        "round_a": 127824867,
+        "round_b": 127766569
+      },
+      "nominal_tof_ns": 7.903316658399415,
+      "aligned_nominal_m": 2.3693547273739073,
+      "vendor_m": 2.37,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127762434,
+        "reply_b": 127826971,
+        "round_a": 127827966,
+        "round_b": 127763385
+      },
+      "nominal_tof_ns": 7.613701008092408,
+      "aligned_nominal_m": 2.282530139693101,
+      "vendor_m": 2.28,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127764239,
+        "reply_b": 127825651,
+        "round_a": 127826161,
+        "round_b": 127765124
+      },
+      "nominal_tof_ns": 5.458302925247412,
+      "aligned_nominal_m": 1.636358050468512,
+      "vendor_m": 1.63,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127764585,
+        "reply_b": 127825315,
+        "round_a": 127825815,
+        "round_b": 127765459
+      },
+      "nominal_tof_ns": 5.376135376055994,
+      "aligned_nominal_m": 1.6117248389285808,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127763961,
+        "reply_b": 127825945,
+        "round_a": 127826439,
+        "round_b": 127764845
+      },
+      "nominal_tof_ns": 5.3918076831516615,
+      "aligned_nominal_m": 1.6164232783953218,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127762793,
+        "reply_b": 127827111,
+        "round_a": 127827607,
+        "round_b": 127763665
+      },
+      "nominal_tof_ns": 5.352682815219672,
+      "aligned_nominal_m": 1.604693938069065,
+      "vendor_m": 1.6,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127764227,
+        "reply_b": 127825683,
+        "round_a": 127826173,
+        "round_b": 127765093
+      },
+      "nominal_tof_ns": 5.305716222202557,
+      "aligned_nominal_m": 1.5906137077045788,
+      "vendor_m": 1.59,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225009243331Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 3,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127765696,
+        "reply_b": 127824208,
+        "round_a": 127824704,
+        "round_b": 127766585
+      },
+      "nominal_tof_ns": 5.419177194457829,
+      "aligned_nominal_m": 1.6246284514640565,
+      "vendor_m": 1.62,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127762830,
+        "reply_b": 127826583,
+        "round_a": 127827570,
+        "round_b": 127763495
+      },
+      "nominal_tof_ns": 6.463151508382537,
+      "aligned_nominal_m": 1.9376040771244083,
+      "vendor_m": 1.93,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127761928,
+        "reply_b": 127827481,
+        "round_a": 127828472,
+        "round_b": 127762597
+      },
+      "nominal_tof_ns": 6.4944427161421645,
+      "aligned_nominal_m": 1.9469849452124557,
+      "vendor_m": 1.94,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127764546,
+        "reply_b": 127824871,
+        "round_a": 127825854,
+        "round_b": 127765207
+      },
+      "nominal_tof_ns": 6.431868325187379,
+      "aligned_nominal_m": 1.9282256147402677,
+      "vendor_m": 1.92,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127761828,
+        "reply_b": 127827587,
+        "round_a": 127828572,
+        "round_b": 127762506
+      },
+      "nominal_tof_ns": 6.506194402349651,
+      "aligned_nominal_m": 1.950508012106243,
+      "vendor_m": 1.95,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127762789,
+        "reply_b": 127826625,
+        "round_a": 127827611,
+        "round_b": 127763467
+      },
+      "nominal_tof_ns": 6.51011496756777,
+      "aligned_nominal_m": 1.951683367989732,
+      "vendor_m": 1.95,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127761607,
+        "reply_b": 127827762,
+        "round_a": 127828793,
+        "round_b": 127762298
+      },
+      "nominal_tof_ns": 6.736997050296882,
+      "aligned_nominal_m": 2.0197009052472517,
+      "vendor_m": 2.02,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127764078,
+        "reply_b": 127825618,
+        "round_a": 127826322,
+        "round_b": 127764941
+      },
+      "nominal_tof_ns": 6.131052785608459,
+      "aligned_nominal_m": 1.8380433847253068,
+      "vendor_m": 1.83,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127762885,
+        "reply_b": 127826683,
+        "round_a": 127827515,
+        "round_b": 127763866
+      },
+      "nominal_tof_ns": 7.093526002913806,
+      "aligned_nominal_m": 2.126585596300445,
+      "vendor_m": 2.13,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127763656,
+        "reply_b": 127826105,
+        "round_a": 127826744,
+        "round_b": 127764415
+      },
+      "nominal_tof_ns": 5.469803606487609,
+      "aligned_nominal_m": 1.639805867966185,
+      "vendor_m": 1.64,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 7,
+      "peer_sequence": 8,
+      "intervals_ticks": {
+        "reply_a": 127765709,
+        "reply_b": 127824009,
+        "round_a": 127824691,
+        "round_b": 127766530
+      },
+      "nominal_tof_ns": 5.880626455461561,
+      "aligned_nominal_m": 1.762967459662649,
+      "vendor_m": 1.76,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127764088,
+        "reply_b": 127825340,
+        "round_a": 127826312,
+        "round_b": 127765076
+      },
+      "nominal_tof_ns": 7.668534631520178,
+      "aligned_nominal_m": 2.298968846441558,
+      "vendor_m": 2.3,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127763921,
+        "reply_b": 127825528,
+        "round_a": 127826479,
+        "round_b": 127764880
+      },
+      "nominal_tof_ns": 7.472901674627866,
+      "aligned_nominal_m": 2.240319561429004,
+      "vendor_m": 2.24,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127765096,
+        "reply_b": 127824273,
+        "round_a": 127825304,
+        "round_b": 127766126
+      },
+      "nominal_tof_ns": 8.063682237155378,
+      "aligned_nominal_m": 2.41743111840775,
+      "vendor_m": 2.42,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127765059,
+        "reply_b": 127824341,
+        "round_a": 127825341,
+        "round_b": 127766087
+      },
+      "nominal_tof_ns": 7.93459571574545,
+      "aligned_nominal_m": 2.378731952859598,
+      "vendor_m": 2.38,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127764179,
+        "reply_b": 127825256,
+        "round_a": 127826221,
+        "round_b": 127765133
+      },
+      "nominal_tof_ns": 7.508096435371281,
+      "aligned_nominal_m": 2.2508706852609945,
+      "vendor_m": 2.25,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127762236,
+        "reply_b": 127827198,
+        "round_a": 127828164,
+        "round_b": 127763268
+      },
+      "nominal_tof_ns": 7.81726061046026,
+      "aligned_nominal_m": 2.343555773236462,
+      "vendor_m": 2.34,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127762739,
+        "reply_b": 127827162,
+        "round_a": 127827661,
+        "round_b": 127763624
+      },
+      "nominal_tof_ns": 5.415293383189773,
+      "aligned_nominal_m": 1.6234641141375983,
+      "vendor_m": 1.62,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127765078,
+        "reply_b": 127824808,
+        "round_a": 127825322,
+        "round_b": 127765962
+      },
+      "nominal_tof_ns": 5.470026256811298,
+      "aligned_nominal_m": 1.6398726168539983,
+      "vendor_m": 1.64,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127765769,
+        "reply_b": 127824136,
+        "round_a": 127824631,
+        "round_b": 127766643
+      },
+      "nominal_tof_ns": 5.356563736100971,
+      "aligned_nominal_m": 1.6058574088793733,
+      "vendor_m": 1.6,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127765478,
+        "reply_b": 127824427,
+        "round_a": 127824922,
+        "round_b": 127766364
+      },
+      "nominal_tof_ns": 5.403527990610079,
+      "aligned_nominal_m": 1.6199369381767965,
+      "vendor_m": 1.62,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127764686,
+        "reply_b": 127825226,
+        "round_a": 127825714,
+        "round_b": 127765587
+      },
+      "nominal_tof_ns": 5.434857846033945,
+      "aligned_nominal_m": 1.6293293925431018,
+      "vendor_m": 1.63,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225134916269Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 4,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127764365,
+        "reply_b": 127825534,
+        "round_a": 127826035,
+        "round_b": 127765255
+      },
+      "nominal_tof_ns": 5.44266451740522,
+      "aligned_nominal_m": 1.6316697737422947,
+      "vendor_m": 1.63,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127761436,
+        "reply_b": 127827958,
+        "round_a": 127828964,
+        "round_b": 127762116
+      },
+      "nominal_tof_ns": 6.596159107218583,
+      "aligned_nominal_m": 1.9774787521121444,
+      "vendor_m": 1.98,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127761451,
+        "reply_b": 127827942,
+        "round_a": 127828949,
+        "round_b": 127762140
+      },
+      "nominal_tof_ns": 6.635292544134588,
+      "aligned_nominal_m": 1.9892106613551814,
+      "vendor_m": 1.98,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127762747,
+        "reply_b": 127826652,
+        "round_a": 127827653,
+        "round_b": 127763412
+      },
+      "nominal_tof_ns": 6.5179121334886005,
+      "aligned_nominal_m": 1.9540208995265715,
+      "vendor_m": 1.95,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127764472,
+        "reply_b": 127824933,
+        "round_a": 127825928,
+        "round_b": 127765147
+      },
+      "nominal_tof_ns": 6.533594776119094,
+      "aligned_nominal_m": 1.9587224375087031,
+      "vendor_m": 1.96,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127763384,
+        "reply_b": 127826026,
+        "round_a": 127827016,
+        "round_b": 127764041
+      },
+      "nominal_tof_ns": 6.4435838313875395,
+      "aligned_nominal_m": 1.931737835140728,
+      "vendor_m": 1.93,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127764635,
+        "reply_b": 127824769,
+        "round_a": 127825765,
+        "round_b": 127765287
+      },
+      "nominal_tof_ns": 6.447498943200504,
+      "aligned_nominal_m": 1.9329115561344814,
+      "vendor_m": 1.93,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127763238,
+        "reply_b": 127826329,
+        "round_a": 127827162,
+        "round_b": 127764234
+      },
+      "nominal_tof_ns": 7.156138038091662,
+      "aligned_nominal_m": 2.1453562122267966,
+      "vendor_m": 2.14,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127764984,
+        "reply_b": 127824766,
+        "round_a": 127825416,
+        "round_b": 127765746
+      },
+      "nominal_tof_ns": 5.524566540818693,
+      "aligned_nominal_m": 1.6562233826565933,
+      "vendor_m": 1.66,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127762726,
+        "reply_b": 127826697,
+        "round_a": 127827674,
+        "round_b": 127763716
+      },
+      "nominal_tof_ns": 7.695919930492801,
+      "aligned_nominal_m": 2.307178752533626,
+      "vendor_m": 2.3,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127763656,
+        "reply_b": 127825751,
+        "round_a": 127826744,
+        "round_b": 127764622
+      },
+      "nominal_tof_ns": 7.664581451401103,
+      "aligned_nominal_m": 2.297783712856744,
+      "vendor_m": 2.29,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127762519,
+        "reply_b": 127826861,
+        "round_a": 127827881,
+        "round_b": 127763522
+      },
+      "nominal_tof_ns": 7.914991016392905,
+      "aligned_nominal_m": 2.3728546118523473,
+      "vendor_m": 2.37,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127764685,
+        "reply_b": 127824658,
+        "round_a": 127825715,
+        "round_b": 127765708
+      },
+      "nominal_tof_ns": 8.13798961075725,
+      "aligned_nominal_m": 2.4397079085873794,
+      "vendor_m": 2.43,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127763951,
+        "reply_b": 127825428,
+        "round_a": 127826449,
+        "round_b": 127764925
+      },
+      "nominal_tof_ns": 7.805413234600419,
+      "aligned_nominal_m": 2.34000401930659,
+      "vendor_m": 2.34,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127762215,
+        "reply_b": 127827220,
+        "round_a": 127828185,
+        "round_b": 127763293
+      },
+      "nominal_tof_ns": 7.993370308943012,
+      "aligned_nominal_m": 2.396352132622245,
+      "vendor_m": 2.39,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127765173,
+        "reply_b": 127824731,
+        "round_a": 127825227,
+        "round_b": 127766053
+      },
+      "nominal_tof_ns": 5.3839627452350705,
+      "aligned_nominal_m": 1.6140714251744497,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127763675,
+        "reply_b": 127826233,
+        "round_a": 127826725,
+        "round_b": 127764552
+      },
+      "nominal_tof_ns": 5.356593761353937,
+      "aligned_nominal_m": 1.6058664102237623,
+      "vendor_m": 1.6,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127762224,
+        "reply_b": 127827679,
+        "round_a": 127828176,
+        "round_b": 127763107
+      },
+      "nominal_tof_ns": 5.39964944098777,
+      "aligned_nominal_m": 1.6187741782520495,
+      "vendor_m": 1.62,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127764095,
+        "reply_b": 127825814,
+        "round_a": 127826305,
+        "round_b": 127764979
+      },
+      "nominal_tof_ns": 5.380071387401383,
+      "aligned_nominal_m": 1.6129048254445308,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127762361,
+        "reply_b": 127827555,
+        "round_a": 127828039,
+        "round_b": 127763236
+      },
+      "nominal_tof_ns": 5.317490148578794,
+      "aligned_nominal_m": 1.594143442033222,
+      "vendor_m": 1.59,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225300888537Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 5,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127763620,
+        "reply_b": 127826276,
+        "round_a": 127826780,
+        "round_b": 127764506
+      },
+      "nominal_tof_ns": 5.438754189502452,
+      "aligned_nominal_m": 1.630497486928738,
+      "vendor_m": 1.63,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127765377,
+        "reply_b": 127824035,
+        "round_a": 127825023,
+        "round_b": 127766045
+      },
+      "nominal_tof_ns": 6.478828467850834,
+      "aligned_nominal_m": 1.9423039113373755,
+      "vendor_m": 1.94,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127764684,
+        "reply_b": 127824724,
+        "round_a": 127825716,
+        "round_b": 127765351
+      },
+      "nominal_tof_ns": 6.490554608130634,
+      "aligned_nominal_m": 1.9458193197547096,
+      "vendor_m": 1.94,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127764605,
+        "reply_b": 127824804,
+        "round_a": 127825795,
+        "round_b": 127765262
+      },
+      "nominal_tof_ns": 6.447507867927989,
+      "aligned_nominal_m": 1.932914231700471,
+      "vendor_m": 1.93,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127762274,
+        "reply_b": 127827110,
+        "round_a": 127828126,
+        "round_b": 127762942
+      },
+      "nominal_tof_ns": 6.588320552523271,
+      "aligned_nominal_m": 1.9751288125328696,
+      "vendor_m": 1.97,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127762005,
+        "reply_b": 127827369,
+        "round_a": 127828395,
+        "round_b": 127762709
+      },
+      "nominal_tof_ns": 6.76831934886266,
+      "aligned_nominal_m": 2.0290910941244964,
+      "vendor_m": 2.03,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B01",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127762496,
+        "reply_b": 127826875,
+        "round_a": 127827904,
+        "round_b": 127763190
+      },
+      "nominal_tof_ns": 6.740923757063103,
+      "aligned_nominal_m": 2.0208781023205424,
+      "vendor_m": 2.02,
+      "software_delays": [
+        16384,
+        16384,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127762537,
+        "reply_b": 127827189,
+        "round_a": 127827863,
+        "round_b": 127763546
+      },
+      "nominal_tof_ns": 6.585085039144952,
+      "aligned_nominal_m": 1.9741588300242912,
+      "vendor_m": 1.97,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B03",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127765365,
+        "reply_b": 127824364,
+        "round_a": 127825035,
+        "round_b": 127766204
+      },
+      "nominal_tof_ns": 5.908041635820081,
+      "aligned_nominal_m": 1.771186323968843,
+      "vendor_m": 1.77,
+      "software_delays": [
+        16371,
+        16371,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127761506,
+        "reply_b": 127827908,
+        "round_a": 127828894,
+        "round_b": 127762508
+      },
+      "nominal_tof_ns": 7.778086173326189,
+      "aligned_nominal_m": 2.3318115724372723,
+      "vendor_m": 2.33,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127762939,
+        "reply_b": 127826444,
+        "round_a": 127827461,
+        "round_b": 127763969
+      },
+      "nominal_tof_ns": 8.008920639040598,
+      "aligned_nominal_m": 2.4010140043049115,
+      "vendor_m": 2.4,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127762183,
+        "reply_b": 127827218,
+        "round_a": 127828217,
+        "round_b": 127763189
+      },
+      "nominal_tof_ns": 7.844589550525925,
+      "aligned_nominal_m": 2.3517487833532824,
+      "vendor_m": 2.35,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127763060,
+        "reply_b": 127826315,
+        "round_a": 127827340,
+        "round_b": 127764085
+      },
+      "nominal_tof_ns": 8.020645532852564,
+      "aligned_nominal_m": 2.40452903904059,
+      "vendor_m": 2.4,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127763953,
+        "reply_b": 127825341,
+        "round_a": 127826447,
+        "round_b": 127765008
+      },
+      "nominal_tof_ns": 8.454886199447046,
+      "aligned_nominal_m": 2.5347111158425077,
+      "vendor_m": 2.53,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B04",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127764219,
+        "reply_b": 127825145,
+        "round_a": 127826181,
+        "round_b": 127765177
+      },
+      "nominal_tof_ns": 7.801472179532788,
+      "aligned_nominal_m": 2.338822520720752,
+      "vendor_m": 2.34,
+      "software_delays": [
+        16376,
+        16376,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 0,
+      "peer_sequence": 1,
+      "intervals_ticks": {
+        "reply_a": 127765497,
+        "reply_b": 127824415,
+        "round_a": 127824903,
+        "round_b": 127766385
+      },
+      "nominal_tof_ns": 5.3839733175946405,
+      "aligned_nominal_m": 1.614074594688112,
+      "vendor_m": 1.61,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 1,
+      "peer_sequence": 2,
+      "intervals_ticks": {
+        "reply_a": 127765695,
+        "reply_b": 127824219,
+        "round_a": 127824705,
+        "round_b": 127766578
+      },
+      "nominal_tof_ns": 5.3565806656803545,
+      "aligned_nominal_m": 1.6058624842395897,
+      "vendor_m": 1.6,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 2,
+      "peer_sequence": 3,
+      "intervals_ticks": {
+        "reply_a": 127762522,
+        "reply_b": 127827384,
+        "round_a": 127827878,
+        "round_b": 127763409
+      },
+      "nominal_tof_ns": 5.403565355581502,
+      "aligned_nominal_m": 1.6199481399134226,
+      "vendor_m": 1.62,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 3,
+      "peer_sequence": 4,
+      "intervals_ticks": {
+        "reply_a": 127765887,
+        "reply_b": 127824020,
+        "round_a": 127824513,
+        "round_b": 127766760
+      },
+      "nominal_tof_ns": 5.344825732546084,
+      "aligned_nominal_m": 1.602338443941641,
+      "vendor_m": 1.6,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 4,
+      "peer_sequence": 5,
+      "intervals_ticks": {
+        "reply_a": 127765888,
+        "reply_b": 127824002,
+        "round_a": 127824512,
+        "round_b": 127766782
+      },
+      "nominal_tof_ns": 5.493504537612546,
+      "aligned_nominal_m": 1.6469112283650187,
+      "vendor_m": 1.65,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    },
+    {
+      "source": "20261107T225426895062Z-chained-four-witness-round",
+      "pair": [
+        "B05",
+        "B02"
+      ],
+      "round": 6,
+      "sequence": 5,
+      "peer_sequence": 6,
+      "intervals_ticks": {
+        "reply_a": 127764470,
+        "reply_b": 127825428,
+        "round_a": 127825930,
+        "round_b": 127765355
+      },
+      "nominal_tof_ns": 5.427007657586328,
+      "aligned_nominal_m": 1.6269759652526277,
+      "vendor_m": 1.62,
+      "software_delays": [
+        16377,
+        16377,
+        16371
+      ]
+    }
+  ]
+}

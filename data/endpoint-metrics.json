@@ -1,0 +1,1064 @@
+{
+  "device_trials": [
+    {
+      "records": [
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1823822.84375
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 259181.1875
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 788438.15625
+        },
+        {
+          "kind": 3,
+          "nominal_active_cycle_us": 255300.765625
+        },
+        {
+          "kind": 7,
+          "nominal_active_cycle_us": 1807486.1875
+        },
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1836860.640625
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 328.21875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 779.203125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 266418.203125
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 1142651.296875
+        },
+        {
+          "kind": 4,
+          "nominal_active_cycle_us": 1215998.546875
+        }
+      ]
+    },
+    {
+      "records": [
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1822225.046875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 257417.28125
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 781327.328125
+        },
+        {
+          "kind": 3,
+          "nominal_active_cycle_us": 248754.28125
+        },
+        {
+          "kind": 7,
+          "nominal_active_cycle_us": 1757618.03125
+        },
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1838214.296875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 253298.375
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 1111029.0
+        },
+        {
+          "kind": 4,
+          "nominal_active_cycle_us": 1193489.078125
+        }
+      ]
+    },
+    {
+      "records": [
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1821588.546875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 255120.34375
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 778121.015625
+        },
+        {
+          "kind": 3,
+          "nominal_active_cycle_us": 258332.234375
+        },
+        {
+          "kind": 7,
+          "nominal_active_cycle_us": 1839228.421875
+        },
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1844745.90625
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 329.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 257405.734375
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 1135177.75
+        },
+        {
+          "kind": 4,
+          "nominal_active_cycle_us": 1194907.90625
+        }
+      ]
+    },
+    {
+      "records": [
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1832909.453125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 254409.078125
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 771232.765625
+        },
+        {
+          "kind": 3,
+          "nominal_active_cycle_us": 254681.0625
+        },
+        {
+          "kind": 7,
+          "nominal_active_cycle_us": 1830305.859375
+        },
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1833487.125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 256293.515625
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 1135361.25
+        },
+        {
+          "kind": 4,
+          "nominal_active_cycle_us": 1200513.21875
+        }
+      ]
+    },
+    {
+      "records": [
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1830428.453125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 256122.34375
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 767241.09375
+        },
+        {
+          "kind": 3,
+          "nominal_active_cycle_us": 252488.25
+        },
+        {
+          "kind": 7,
+          "nominal_active_cycle_us": 1781239.1875
+        },
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1833225.921875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 263236.578125
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 1112036.390625
+        },
+        {
+          "kind": 4,
+          "nominal_active_cycle_us": 1196672.796875
+        }
+      ]
+    },
+    {
+      "records": [
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1821232.21875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 260270.9375
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 788086.484375
+        },
+        {
+          "kind": 3,
+          "nominal_active_cycle_us": 253199.625
+        },
+        {
+          "kind": 7,
+          "nominal_active_cycle_us": 1806107.625
+        },
+        {
+          "kind": 5,
+          "nominal_active_cycle_us": 1842088.09375
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 689.46875
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 321.53125
+        },
+        {
+          "kind": 1,
+          "nominal_active_cycle_us": 295.078125
+        },
+        {
+          "kind": 2,
+          "nominal_active_cycle_us": 264222.390625
+        },
+        {
+          "kind": 6,
+          "nominal_active_cycle_us": 1149313.25
+        },
+        {
+          "kind": 4,
+          "nominal_active_cycle_us": 1208433.71875
+        }
+      ]
+    }
+  ]
+}

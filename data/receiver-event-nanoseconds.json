@@ -1,0 +1,1313 @@
+{
+  "clock_estimate_quantum_ppb": 14.901161193847656,
+  "absolute_responder_poll_final_clock_change_ppb": {
+    "cir-load/B01": {
+      "n": 72,
+      "median": 74.50580596923828,
+      "minimum": 0.0,
+      "maximum": 253.31974029541016,
+      "iqr": 78.2310962677002
+    },
+    "cir-load/B03": {
+      "n": 39,
+      "median": 74.50580596923828,
+      "minimum": 0.0,
+      "maximum": 223.51741790771484,
+      "iqr": 111.75870895385742
+    },
+    "fixed-role/B01": {
+      "n": 24,
+      "median": 44.70348358154297,
+      "minimum": 0.0,
+      "maximum": 238.4185791015625,
+      "iqr": 78.2310962677002
+    },
+    "fixed-role/B03": {
+      "n": 12,
+      "median": 89.40696716308594,
+      "minimum": 14.901161193847656,
+      "maximum": 134.1104507446289,
+      "iqr": 44.70348358154297
+    },
+    "fixed-role/B04": {
+      "n": 24,
+      "median": 52.1540641784668,
+      "minimum": 0.0,
+      "maximum": 193.71509552001953,
+      "iqr": 63.32993507385254
+    },
+    "fixed-role/B05": {
+      "n": 24,
+      "median": 59.604644775390625,
+      "minimum": 0.0,
+      "maximum": 223.51741790771484,
+      "iqr": 74.50580596923828
+    }
+  },
+  "exchanges": [
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "production",
+      "responder_poll_final_clock_change_ppb": null
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 89.40696716308594
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 119.20928955078125
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 89.40696716308594
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 89.40696716308594
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -119.20928955078125
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -44.70348358154297
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -163.91277313232422
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -193.71509552001953
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 193.71509552001953
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 149.01161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -134.1104507446289
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -29.802322387695312
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -29.802322387695312
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 44.70348358154297
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -134.1104507446289
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -223.51741790771484
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 104.3081283569336
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -119.20928955078125
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 44.70348358154297
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -119.20928955078125
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 238.4185791015625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -44.70348358154297
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -44.70348358154297
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -119.20928955078125
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 149.01161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -104.3081283569336
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 89.40696716308594
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -134.1104507446289
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -29.802322387695312
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 44.70348358154297
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 134.1104507446289
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -178.81393432617188
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 104.3081283569336
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 74.50580596923828
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": 44.70348358154297
+    },
+    {
+      "cohort": "fixed-role",
+      "responder_poll_final_clock_change_ppb": -29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -44.70348358154297
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 253.31974029541016
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 149.01161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 134.1104507446289
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 149.01161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -178.81393432617188
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 163.91277313232422
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 178.81393432617188
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 134.1104507446289
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 44.70348358154297
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 119.20928955078125
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 134.1104507446289
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -223.51741790771484
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -149.01161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -44.70348358154297
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 134.1104507446289
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -253.31974029541016
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 178.81393432617188
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -119.20928955078125
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -44.70348358154297
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -149.01161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 44.70348358154297
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 119.20928955078125
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 0.0
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -134.1104507446289
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -119.20928955078125
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 134.1104507446289
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -163.91277313232422
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 163.91277313232422
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -163.91277313232422
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 134.1104507446289
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 149.01161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 149.01161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 163.91277313232422
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -163.91277313232422
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -89.40696716308594
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -44.70348358154297
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -59.604644775390625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 238.4185791015625
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 44.70348358154297
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -193.71509552001953
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -74.50580596923828
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 119.20928955078125
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 14.901161193847656
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -29.802322387695312
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": 104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -104.3081283569336
+    },
+    {
+      "cohort": "cir-load",
+      "responder_poll_final_clock_change_ppb": -44.70348358154297
+    }
+  ]
+}

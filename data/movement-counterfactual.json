@@ -1,0 +1,155 @@
+{
+  "schema": "era.movement-counterfactual.v1",
+  "status": "passed",
+  "mode": "Synthetic trajectories checked against saved observation constraints. No physical movement or new RF evidence.",
+  "source": "20261101T194905840845Z-location-session-v3-honest",
+  "parent_anchor": "cf1652b453c229845988b057301b3655661fa27a64c25788217f66d9eda9585d",
+  "source_manifest_sha256": "559b90f46ebcaa92931237e2e4e2843f1de9ecd47c052b5f44708d2d2132f2e2",
+  "tool_sha256": "5acba0e1ade914609f37371a31eee2862086ccab6ba93bb34b1817eb30c6f34c",
+  "helper_sha256": "6d475e44e8dbe93eb3caf9218f938f2be234520e620d954835bababe731b033a",
+  "execution_interval_runtime_ns": [
+    598508285003,
+    801937703245
+  ],
+  "approved_region_mm": [
+    [
+      -4000,
+      4000
+    ],
+    [
+      -4000,
+      4000
+    ],
+    [
+      -3000,
+      5000
+    ]
+  ],
+  "feasible_reference_point_mm": [
+    0,
+    0,
+    1130
+  ],
+  "observation_windows_runtime_ns": [
+    [
+      609376445515,
+      626448191195
+    ],
+    [
+      627788581052,
+      644809708865
+    ],
+    [
+      647233699503,
+      664373226225
+    ],
+    [
+      668031768755,
+      685150455700
+    ],
+    [
+      709354838628,
+      726375134330
+    ],
+    [
+      727660582739,
+      744755139396
+    ],
+    [
+      747304473806,
+      764474819589
+    ],
+    [
+      768047949710,
+      785513584161
+    ]
+  ],
+  "gap": {
+    "start_runtime_ns": 685150455700,
+    "end_runtime_ns": 709354838628,
+    "duration_ns": 24204382928
+  },
+  "escape_and_return": {
+    "speed_mm_s": 500,
+    "maximum_x_mm": 4500,
+    "exit_runtime_ns": 693150455700,
+    "reentry_runtime_ns": 701354838628,
+    "outside_duration_ns": 8204382928,
+    "attachment_radius_mm": 100,
+    "processor_guaranteed_outside_runtime_ns": [
+      693350455700,
+      701154838628
+    ],
+    "processor_guaranteed_outside_duration_ns": 7804382928,
+    "knots": [
+      {
+        "runtime_ns": 598508285003,
+        "position_mm": [
+          0,
+          0,
+          1130
+        ]
+      },
+      {
+        "runtime_ns": 685150455700,
+        "position_mm": [
+          0,
+          0,
+          1130
+        ]
+      },
+      {
+        "runtime_ns": 694150455700,
+        "position_mm": [
+          4500,
+          0,
+          1130
+        ]
+      },
+      {
+        "runtime_ns": 700354838628,
+        "position_mm": [
+          4500,
+          0,
+          1130
+        ]
+      },
+      {
+        "runtime_ns": 709354838628,
+        "position_mm": [
+          0,
+          0,
+          1130
+        ]
+      },
+      {
+        "runtime_ns": 801937703245,
+        "position_mm": [
+          0,
+          0,
+          1130
+        ]
+      }
+    ],
+    "position_unchanged_through_all_observation_windows": true,
+    "stationary_contract_findings": [
+      "supported",
+      "supported"
+    ],
+    "movement_contract_findings": [
+      "inconclusive",
+      "inconclusive"
+    ],
+    "interpretation": "Escape violates the original zero-speed premise. With an admitted 500 mm/s bound the retained certificate cannot support containment."
+  },
+  "slow_control": {
+    "speed_mm_s": 1,
+    "maximum_excursion_mm": 12,
+    "stays_inside_region": true,
+    "findings": [
+      "supported",
+      "supported"
+    ]
+  },
+  "scope": "Spatial-contract analysis, not a new signed movement session. Actual trajectory, power, cabling, physical attachment and site obstacles are unmeasured. Synthetic physical time follows the nominal runtime clock, an allowed clock mapping. Fixed containment certificates provide sufficient tests and may be conservative. An inconclusive finding does not prove relocation or active detection."
+}

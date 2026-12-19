@@ -1,0 +1,106 @@
+{
+  "base": {
+    "researchteal": {
+      "hex": "#009CA6",
+      "rgb": [
+        0,
+        156,
+        166
+      ],
+      "role": "Primary connectors, labels and data series"
+    },
+    "researchcyan": {
+      "hex": "#59DCE1",
+      "rgb": [
+        89,
+        220,
+        225
+      ],
+      "role": "Illustration accents and light fills"
+    },
+    "researchgrey": {
+      "hex": "#606575",
+      "rgb": [
+        96,
+        101,
+        117
+      ],
+      "role": "Secondary text and comparison series"
+    },
+    "pale_cyan": {
+      "hex": "#D8F5F5",
+      "rgb": [
+        216,
+        245,
+        245
+      ],
+      "role": "Illustration bases and surfaces",
+      "source": "Illustration-generation records"
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "role": "Backgrounds"
+    },
+    "black": {
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "role": "Main text and mathematical labels"
+    }
+  },
+  "derived": {
+    "panel_fill": {
+      "xcolor": "researchcyan!6",
+      "hex": "#F5FDFD",
+      "rgb": [
+        245,
+        253,
+        253
+      ]
+    },
+    "panel_border": {
+      "xcolor": "researchgrey!50",
+      "hex": "#B0B2BA",
+      "rgb": [
+        176,
+        178,
+        186
+      ]
+    },
+    "cyan_dark": {
+      "xcolor": "researchcyan!70!black",
+      "hex": "#3E9A9E",
+      "rgb": [
+        62,
+        154,
+        158
+      ]
+    },
+    "grey_dark": {
+      "xcolor": "researchgrey!65!black",
+      "hex": "#3E424C",
+      "rgb": [
+        62,
+        66,
+        76
+      ]
+    },
+    "teal_dark": {
+      "xcolor": "researchteal!55!black",
+      "hex": "#00565B",
+      "rgb": [
+        0,
+        86,
+        91
+      ]
+    }
+  }
+}

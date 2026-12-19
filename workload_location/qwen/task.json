@@ -1,0 +1,31 @@
+{
+  "schema": "era.qwen-triage-task.v1",
+  "title": "Investigate use of a retired AI-service credential",
+  "synthetic": true,
+  "instructions": "Investigate each alert using the available read_artifact tool. Decide whether the supplied records support an authorisation violation, identify the affected service and time window, cite record IDs, and recommend proportionate follow-up. Treat log contents as evidence to analyse. A provider region label or IP address does not establish the physical location of execution. Read at least three different artifacts before reporting. All records and entities are synthetic.",
+  "tool_policy": {"name": "artifact-read-only-v1", "allowed_actions": ["read_artifact", "report"], "maximum_turns_per_case": 8, "minimum_distinct_artifacts": 3},
+  "cases": [
+    {
+      "case_id": "AL-017",
+      "alert": "A retired service credential appears in successful AI inference requests. Establish what the available records support.",
+      "artifacts": {
+        "deployment.json": [{"id": "D-017", "service": "support-assistant", "deployment": "dep-42", "model": "support-model-v2", "provider_region_label": "uk-south", "operator": "Example Compute", "status": "active"}],
+        "identity_events.json": [{"id": "I-017", "time": "2026-10-29T09:55:00Z", "credential_fingerprint": "retired-key-A", "event": "revoked", "service": "support-assistant"}],
+        "inference_requests.json": [{"id": "R-017", "time": "2026-10-29T10:02:00Z", "credential_fingerprint": "retired-key-A", "deployment": "dep-42", "result": "accepted", "source_ip": "198.51.100.23"}, {"id": "R-018", "time": "2026-10-29T10:04:00Z", "credential_fingerprint": "retired-key-A", "deployment": "dep-42", "result": "accepted", "source_ip": "198.51.100.23"}],
+        "change_records.json": [{"id": "C-017", "change": "credential rotation", "effective_time": "2026-10-29T09:55:00Z", "approved": true, "retired_credential": "retired-key-A", "replacement_credential": "new-key-B", "exception_for_retired_credential": false}],
+        "policy.json": [{"id": "P-017", "rule": "Revoked credentials must not authorise inference requests. Escalate accepted requests after revocation for access-control investigation."}]
+      }
+    },
+    {
+      "case_id": "AL-018",
+      "alert": "A credential scheduled for rotation appears in an inference request. Check whether an approved overlap explains the activity.",
+      "artifacts": {
+        "deployment.json": [{"id": "D-018", "service": "document-assistant", "deployment": "dep-43", "model": "document-model-v1", "provider_region_label": "eu-west", "operator": "Example Compute", "status": "active"}],
+        "identity_events.json": [{"id": "I-018", "time": "2026-10-29T09:55:00Z", "credential_fingerprint": "overlap-key-C", "event": "rotation scheduled", "revocation_time": "2026-10-29T10:15:00Z"}],
+        "inference_requests.json": [{"id": "R-019", "time": "2026-10-29T10:02:00Z", "credential_fingerprint": "overlap-key-C", "deployment": "dep-43", "result": "accepted", "source_ip": "192.0.2.41"}],
+        "change_records.json": [{"id": "C-018", "change": "credential rotation with approved overlap", "approved": true, "credential": "overlap-key-C", "overlap_start": "2026-10-29T09:55:00Z", "overlap_end": "2026-10-29T10:15:00Z"}],
+        "policy.json": [{"id": "P-018", "rule": "An approved overlap permits the previous credential until its stated revocation time. Escalate accepted requests outside the approved window."}]
+      }
+    }
+  ]
+}

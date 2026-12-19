@@ -1,0 +1,512 @@
+{
+  "rounds": [
+    {
+      "anchors_mm": [
+        [
+          -1142,
+          1142,
+          1080
+        ],
+        [
+          847,
+          -1446,
+          920
+        ],
+        [
+          -866,
+          -1626,
+          860
+        ],
+        [
+          1393,
+          726,
+          1030
+        ]
+      ],
+      "axis_certificates": [
+        {
+          "attachment_radius_mm": 100,
+          "axis": 0,
+          "bound_mm": 895,
+          "centre_mm": [
+            {
+              "denominator": 50000,
+              "numerator": 65841377
+            },
+            {
+              "denominator": 25000,
+              "numerator": 10574607
+            },
+            {
+              "denominator": 10000,
+              "numerator": 10146539
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 50000000,
+            "numerator": 222791257254239
+          },
+          "radius_upper_mm": 2111,
+          "sign": -1,
+          "weights": [
+            0,
+            139510,
+            0,
+            860490
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 0,
+          "bound_mm": 1603,
+          "centre_mm": [
+            {
+              "denominator": 50000,
+              "numerator": -49581553
+            },
+            {
+              "denominator": 12500,
+              "numerator": -4575599
+            },
+            {
+              "denominator": 10000,
+              "numerator": 9601407
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 50000000,
+            "numerator": 310853306051477
+          },
+          "radius_upper_mm": 2494,
+          "sign": 1,
+          "weights": [
+            455185,
+            0,
+            544815,
+            0
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 1,
+          "bound_mm": 1444,
+          "centre_mm": [
+            {
+              "denominator": 200000,
+              "numerator": 124035473
+            },
+            {
+              "denominator": 31250,
+              "numerator": 26650693
+            },
+            {
+              "denominator": 20000,
+              "numerator": 20904861
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 1000000000000,
+            "numerator": 4818467346198020701
+          },
+          "radius_upper_mm": 2196,
+          "sign": -1,
+          "weights": [
+            304861,
+            0,
+            0,
+            695139
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 1,
+          "bound_mm": 1005,
+          "centre_mm": [
+            {
+              "denominator": 500000,
+              "numerator": 14228327
+            },
+            {
+              "denominator": 25000,
+              "numerator": -38300289
+            },
+            {
+              "denominator": 25000,
+              "numerator": 22283237
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 250000000000,
+            "numerator": 1484000770655894929
+          },
+          "radius_upper_mm": 2437,
+          "sign": 1,
+          "weights": [
+            0,
+            522158,
+            477842,
+            0
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 2,
+          "bound_mm": 937,
+          "centre_mm": [
+            {
+              "denominator": 125000,
+              "numerator": 71889437
+            },
+            {
+              "denominator": 15625,
+              "numerator": -1961808
+            },
+            {
+              "denominator": 12500,
+              "numerator": 12105631
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 3125000000,
+            "numerator": 10172786542273073
+          },
+          "radius_upper_mm": 1805,
+          "sign": -1,
+          "weights": [
+            0,
+            0,
+            362056,
+            637944
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 2,
+          "bound_mm": 2864,
+          "centre_mm": [
+            {
+              "denominator": 1000000,
+              "numerator": 445166521
+            },
+            {
+              "denominator": 62500,
+              "numerator": -16303407
+            },
+            {
+              "denominator": 100000,
+              "numerator": 95867123
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 200000000000,
+            "numerator": 651058270592942897
+          },
+          "radius_upper_mm": 1805,
+          "sign": 1,
+          "weights": [
+            0,
+            0,
+            419581,
+            580419
+          ]
+        }
+      ],
+      "mesh_max_ball_residual_m": -6.340039604424419e-11,
+      "mesh_vertices": 8320,
+      "outer_centre_mm": [
+        58.0,
+        -301.0,
+        972.5
+      ],
+      "processor_axis_intervals_mm": [
+        [
+          -895,
+          1603
+        ],
+        [
+          -1444,
+          1005
+        ],
+        [
+          -937,
+          2864
+        ]
+      ],
+      "processor_outer_radius_mm": 2139,
+      "reference_point_mm": [
+        0,
+        0,
+        1130
+      ],
+      "responder_bounds_mm": [
+        3046,
+        2489,
+        2684,
+        2208
+      ],
+      "round": 1,
+      "scope": "Conditional on the recorded geometry, timing, attachment and stationarity premises. Post-hoc axis certificates do not change the original protocol decision.",
+      "witnesses": [
+        "B01",
+        "B03",
+        "B04",
+        "B05"
+      ]
+    },
+    {
+      "anchors_mm": [
+        [
+          -1142,
+          1142,
+          1080
+        ],
+        [
+          847,
+          -1446,
+          920
+        ],
+        [
+          -866,
+          -1626,
+          860
+        ],
+        [
+          1393,
+          726,
+          1030
+        ]
+      ],
+      "axis_certificates": [
+        {
+          "attachment_radius_mm": 100,
+          "axis": 0,
+          "bound_mm": 899,
+          "centre_mm": [
+            {
+              "denominator": 500000,
+              "numerator": 657768671
+            },
+            {
+              "denominator": 250000,
+              "numerator": 104462961
+            },
+            {
+              "denominator": 100000,
+              "numerator": 101439397
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 5000000000,
+            "numerator": 22343345478889931
+          },
+          "radius_upper_mm": 2114,
+          "sign": -1,
+          "weights": [
+            0,
+            141873,
+            0,
+            858127
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 0,
+          "bound_mm": 1609,
+          "centre_mm": [
+            {
+              "denominator": 250000,
+              "numerator": -246875387
+            },
+            {
+              "denominator": 62500,
+              "numerator": -25466421
+            },
+            {
+              "denominator": 50000,
+              "numerator": 47842453
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 1250000000,
+            "numerator": 7782853463097357
+          },
+          "radius_upper_mm": 2496,
+          "sign": 1,
+          "weights": [
+            440223,
+            0,
+            559777,
+            0
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 1,
+          "bound_mm": 1458,
+          "centre_mm": [
+            {
+              "denominator": 100000,
+              "numerator": 64482517
+            },
+            {
+              "denominator": 15625,
+              "numerator": 13262147
+            },
+            {
+              "denominator": 10000,
+              "numerator": 10447569
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 250000000000,
+            "numerator": 1215965528237584341
+          },
+          "radius_upper_mm": 2206,
+          "sign": -1,
+          "weights": [
+            295138,
+            0,
+            0,
+            704862
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 1,
+          "bound_mm": 997,
+          "centre_mm": [
+            {
+              "denominator": 62500,
+              "numerator": 555673
+            },
+            {
+              "denominator": 3125,
+              "numerator": -4793961
+            },
+            {
+              "denominator": 3125,
+              "numerator": 2783263
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 3906250000,
+            "numerator": 23074975138096429
+          },
+          "radius_upper_mm": 2431,
+          "sign": 1,
+          "weights": [
+            0,
+            510736,
+            489264,
+            0
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 2,
+          "bound_mm": 933,
+          "centre_mm": [
+            {
+              "denominator": 500000,
+              "numerator": 282337199
+            },
+            {
+              "denominator": 31250,
+              "numerator": -4263333
+            },
+            {
+              "denominator": 50000,
+              "numerator": 48383237
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 50000000000,
+            "numerator": 161959951226763617
+          },
+          "radius_upper_mm": 1800,
+          "sign": -1,
+          "weights": [
+            0,
+            0,
+            366678,
+            633322
+          ]
+        },
+        {
+          "attachment_radius_mm": 100,
+          "axis": 2,
+          "bound_mm": 2858,
+          "centre_mm": [
+            {
+              "denominator": 1000000,
+              "numerator": 435046201
+            },
+            {
+              "denominator": 62500,
+              "numerator": -16961967
+            },
+            {
+              "denominator": 100000,
+              "numerator": 95790963
+            }
+          ],
+          "radius_squared_mm": {
+            "denominator": 200000000000,
+            "numerator": 647839756257919217
+          },
+          "radius_upper_mm": 1800,
+          "sign": 1,
+          "weights": [
+            0,
+            0,
+            424061,
+            575939
+          ]
+        }
+      ],
+      "mesh_max_ball_residual_m": -6.390044049453536e-11,
+      "mesh_vertices": 8320,
+      "outer_centre_mm": [
+        58.0,
+        -301.0,
+        972.5
+      ],
+      "processor_axis_intervals_mm": [
+        [
+          -899,
+          1609
+        ],
+        [
+          -1458,
+          997
+        ],
+        [
+          -933,
+          2858
+        ]
+      ],
+      "processor_outer_radius_mm": 2145,
+      "reference_point_mm": [
+        0,
+        0,
+        1130
+      ],
+      "responder_bounds_mm": [
+        3072,
+        2488,
+        2670,
+        2213
+      ],
+      "round": 2,
+      "scope": "Conditional on the recorded geometry, timing, attachment and stationarity premises. Post-hoc axis certificates do not change the original protocol decision.",
+      "witnesses": [
+        "B01",
+        "B03",
+        "B04",
+        "B05"
+      ]
+    }
+  ],
+  "enclosure_scope": "Nonnegative integer weights checked using exact rational arithmetic and outward rounding.",
+  "mesh_scope": "Ray/sphere intersection vertices with inscribed triangular faces. Every vertex is checked against every recorded ball."
+}

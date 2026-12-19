@@ -1,0 +1,233 @@
+{
+  "acquisition": {
+    "command_median_s": {
+      "Chained receipt operations": 17.531000160844997,
+      "Execution brackets": 0.19950243807397783,
+      "Initialisation and cleanup": 7.422101157600991,
+      "Other commands": 0.007077271468006074,
+      "Pair setup and arming": 23.042177114868537,
+      "RF capture tool": 16.590543007478118,
+      "Signed logs and configuration": 7.943766416166909
+    },
+    "n": 2,
+    "unattributed_median_s": 0.132685337498458
+  },
+  "all_phase_signing_ms": {
+    "maximum": 12.594004,
+    "median": 0.17955500000000002,
+    "minimum": 0.10477,
+    "n": 3906,
+    "p90": 0.237525,
+    "p95": 0.2547425
+  },
+  "checks": {
+    "checkpoint_subspans_sum_per_record": true,
+    "event_timestamps_recompute": true,
+    "prior_summaries_match": true,
+    "renewal_stages_sum_per_round": true
+  },
+  "hardware_collection_ms": {
+    "cpu-evidence": {
+      "maximum": 14.903385,
+      "median": 14.426679499999999,
+      "minimum": 14.400305,
+      "n": 6,
+      "p90": null,
+      "p95": null
+    },
+    "gpu-evidence": {
+      "maximum": 52.649767,
+      "median": 42.286309,
+      "minimum": 34.456332,
+      "n": 6,
+      "p90": null,
+      "p95": null
+    }
+  },
+  "new_hardware_experiments": false,
+  "percentile_scope": "Empirical within-run quantiles, not confidence bounds or independent sessions. Reported only for n >= 20.",
+  "primary_session": "20261101T194905840845Z-location-session-v3-honest",
+  "quantile_method": "Linear interpolation at (n - 1) p, equivalent to NumPy method=linear",
+  "renewal": {
+    "acquisition_share_percent": [
+      94.25969558890128,
+      94.15697572148908
+    ],
+    "n": 2,
+    "scope": "Two sequential renewals in one virtio session. Disjoint host-monotonic parent spans. Native subspans are nested.",
+    "source": "20261108T151936351178Z-location-session-v3-honest",
+    "stages": [
+      {
+        "label": "Four-link acquisition",
+        "values_s": [
+          72.878729141,
+          72.858976667
+        ]
+      },
+      {
+        "label": "CPU/GPU source appraisal",
+        "values_s": [
+          3.529122068,
+          3.529662067
+        ]
+      },
+      {
+        "label": "Agreement and proof check",
+        "values_s": [
+          0.719094289,
+          0.801561691
+        ]
+      },
+      {
+        "label": "Runtime refresh call",
+        "values_s": [
+          0.076243992,
+          0.078464358
+        ]
+      },
+      {
+        "label": "Renewal delivery and admission",
+        "values_s": [
+          0.035657426,
+          0.034657237
+        ]
+      },
+      {
+        "label": "Other controls and policy",
+        "values_s": [
+          0.0781109690000039,
+          0.07700600000000721
+        ]
+      }
+    ],
+    "total_s": [
+      77.316957885,
+      77.38032802
+    ]
+  },
+  "request_completion_ms": {
+    "maximum": 7376.209549,
+    "median": 507.661159,
+    "minimum": 347.004936,
+    "n": 434,
+    "p90": 512.541211,
+    "p95": 514.70052
+  },
+  "rows": [
+    {
+      "clock": "Guest monotonic",
+      "id": "marker_delivery",
+      "label": "Engine marker to worker",
+      "maximum": 0.40457,
+      "median": 0.11213999999999999,
+      "minimum": 0.07378,
+      "n": 2604,
+      "p90": 0.145107,
+      "p95": 0.15667550000000002,
+      "population": "The same 2,604 intermediate execution checkpoints in the primary session. Trigger configuration is documented in the workload appendix.",
+      "unit": "ms"
+    },
+    {
+      "clock": "Guest monotonic",
+      "id": "runtime_dispatch",
+      "label": "Worker to record construction",
+      "maximum": 0.23087,
+      "median": 0.07284,
+      "minimum": 0.02726,
+      "n": 2604,
+      "p90": 0.09356,
+      "p95": 0.0991725,
+      "population": "The same 2,604 intermediate execution checkpoints in the primary session. Trigger configuration is documented in the workload appendix.",
+      "unit": "ms"
+    },
+    {
+      "clock": "Guest monotonic",
+      "id": "token_signing",
+      "label": "Record construction and signing",
+      "maximum": 12.594004,
+      "median": 0.1885,
+      "minimum": 0.11218,
+      "n": 2604,
+      "p90": 0.24048100000000003,
+      "p95": 0.25702415,
+      "population": "The same 2,604 intermediate execution checkpoints in the primary session. Trigger configuration is documented in the workload appendix.",
+      "unit": "ms"
+    },
+    {
+      "clock": "Guest monotonic",
+      "id": "token_total",
+      "label": "Engine marker to signed record",
+      "maximum": 12.745834,
+      "median": 0.37683049999999996,
+      "minimum": 0.22867,
+      "n": 2604,
+      "p90": 0.46932,
+      "p95": 0.4956075,
+      "population": "The same 2,604 intermediate execution checkpoints in the primary session. Trigger configuration is documented in the workload appendix.",
+      "unit": "ms"
+    },
+    {
+      "clock": "Guest monotonic",
+      "id": "record_spacing",
+      "label": "Spacing between signed records",
+      "maximum": 7084.096471,
+      "median": 61.306651,
+      "minimum": 2.807321,
+      "n": 3905,
+      "p90": 68.1282424,
+      "p95": 68.276513,
+      "population": "3,905 adjacent intervals across all primary-session record phases",
+      "unit": "ms"
+    },
+    {
+      "clock": "Guest monotonic",
+      "id": "request_completion",
+      "label": "Request start to completion",
+      "maximum": 7376.209549,
+      "median": 507.661159,
+      "minimum": 347.004936,
+      "n": 434,
+      "p90": 512.541211,
+      "p95": 514.70052,
+      "population": "434 completed requests in the primary session",
+      "unit": "ms"
+    },
+    {
+      "clock": "MCU nominal cycles",
+      "id": "rx_callback",
+      "label": "Receive callback and gate",
+      "maximum": 0.779203125,
+      "median": 0.32153125,
+      "minimum": 0.295078125,
+      "n": 205,
+      "p90": 0.32153125,
+      "p95": 0.68946875,
+      "population": "205 callbacks from the separate retained diagnostic acquisitions",
+      "unit": "ms"
+    },
+    {
+      "clock": "Radio ticks",
+      "id": "radio_exchange",
+      "label": "Poll-to-final transmission span",
+      "maximum": 4.0,
+      "median": 4.0,
+      "minimum": 4.0,
+      "n": 48,
+      "p90": 4.0,
+      "p95": 4.0,
+      "population": "48 matched exchanges, including programmed reply delays",
+      "unit": "ms"
+    }
+  ],
+  "schema": "era.main-evaluation-latency.v1",
+  "source_sha256": {
+    "assembly-latency-blueprint.json": "0d1ad0f5b6071605790a15f74126b0ce65110190d97f2f4a507881cbf56f34a8",
+    "endpoint-metrics.json": "3ecdee682f0b38a33a443ec678d247113b8a2fced6f193ab5b6aa0e8d3623553",
+    "extended-measurements.json": "3858d7131a114b51c27eb6dbffbd7555fc508f78dda327deb6b5f7ff23840889",
+    "fast-path-measurements.json": "18add64adc7f0eed6e00de82ca18f200239d86e76ef230c49ec70430c26a8428",
+    "measured-checkpoints.json": "8d656010e7567c6996141ed80614b8ca0ba6ab235170774e246b67e672ae91f2",
+    "measured-qwen-checkpoint-pipeline.json": "6c667d7633a037b52853547751cb759d87f8d82b76db776dc698e45cee3131d7",
+    "measured-qwen-guest-trace.json": "e1e35235b9f94fd8bf95d0ab037fec9810d737e31748e972005780c12fd7045e",
+    "measured-qwen-inference-phases.json": "fa488c0c9067e4ed59d5f95c6622facf3788f45fa49920d48f635ba69ea25216"
+  }
+}

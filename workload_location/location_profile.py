@@ -1,0 +1,81 @@
+"""Predeclared laboratory assumptions and regions for the location campaign."""
+
+
+def profile_for(
+    committee,
+    authority,
+    rounds=3,
+    zone="installation",
+    clock_model="bounded-variation",
+    deadline_ms=120000,
+):
+    boxes = {
+        "installation": [[-4000, 4000], [-4000, 4000], [-3000, 5000]],
+        "room": [[-2100, 2100], [-2200, 1800], [0, 2400]],
+        "outside": [[20000, 28000], [-4000, 4000], [-3000, 5000]],
+    }
+    order = ["B01", "B03", "B04", "B05"]
+    return dict(
+        schema="era.location-session-profile.v3-lab",
+        committee=committee,
+        appraisal_authority=authority,
+        witness_order=order,
+        responder="B02",
+        zone_id="assumed-lab-" + zone + "-volume",
+        zone_mm=boxes[zone],
+        anchors_mm={
+            "B01": [-1142, 1142, 1080],
+            "B03": [847, -1446, 920],
+            "B04": [-866, -1626, 860],
+            "B05": [1393, 726, 1030],
+        },
+        witness_appraiser_map={w: m["address_hex"] for w, m in zip(order, committee["members"])},
+        reference_status="Assumed tape-fit geometry and provisional physical/USB mapping. No survey accuracy result.",
+        spatial_contract=dict(
+            clock_model=clock_model,
+            absolute_rate_ppm=40,
+            within_exchange_variation_ppb=100,
+            interval_marker_allowance_ps=1000,
+            anchor_uncertainty_mm=250,
+            attachment_radius_mm=100,
+            maximum_speed_mm_s=0,
+            software_antenna_delays={
+                "B01": 16384,
+                "B02": 16371,
+                "B03": 16371,
+                "B04": 16376,
+                "B05": 16377,
+            },
+            status="Explicit laboratory assumptions, including bounded adversarial marker error. No empirical RF qualification or failure probability.",
+        ),
+        policy=dict(
+            decision_scope="conditional-workload-location",
+            laboratory_assumptions_accepted=True,
+            coverage_start="before-worker-launch",
+            require_registration=True,
+            rounds=rounds,
+            runtime_clock_uncertainty_ns=1000000,
+            appraiser_clock_uncertainty_ns=1000000,
+            maximum_relative_rate_ppb=100000,
+            bootstrap_limit_ns=240000000000,
+            maximum_observation_age_ns=240000000000,
+            maximum_hardware_age_ns=240000000000,
+            round_deadline_ns=deadline_ms * 1000000,
+            receiver_gate_threshold=702,
+            stationary_installation_assumed=True,
+            per_round_cpu_gpu_refresh=True,
+            vendor_appraisal="authenticated-delegated-appraisal-v1",
+            radio_round_boundary="planned-reset-and-signed-identity-reenrolment",
+        ),
+        accepted_premises=[
+            "protected sensor-to-processor attachment",
+            "protected endpoint firmware and keys",
+            "faithful registered provisioned runtime",
+            "stationary installation across planned radio resets",
+            "bounded per-exchange rate variation and marker error as declared",
+            "accepted reference geometry and uncertainty as declared",
+            "trusted assessor acquisition/time recorder and delegated vendor appraisal",
+            "bounded runtime/reference-clock rate and appraiser clock uncertainty as declared",
+            "at most one faulty member among four appraisers",
+        ],
+    )

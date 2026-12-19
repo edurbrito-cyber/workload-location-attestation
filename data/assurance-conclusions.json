@@ -1,0 +1,2028 @@
+{
+  "sensitivity": {
+    "marker_sweep": [
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2713,
+            2128,
+            2310,
+            1853
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 9726037
+          },
+          "processor_enclosure_radius_upper_mm": 1660,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 0,
+        "profile_digest": "c3bd647bef32db71611be7b43e921605c69c737747dd3c820adf86ca32c21ac5"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2728,
+            2143,
+            2325,
+            1868
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 9997057
+          },
+          "processor_enclosure_radius_upper_mm": 1681,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 50,
+        "profile_digest": "a7a6d344fa87be6be81a0ac3eb7b827e52f706c112fa0dc532d50344a759c2bc"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2742,
+            2158,
+            2340,
+            1883
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 2566098
+          },
+          "processor_enclosure_radius_upper_mm": 1702,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 100,
+        "profile_digest": "6c2e797c0a648679d3e54c2f2566f46e2e73dba84a259246db549eaac75a3006"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2772,
+            2188,
+            2370,
+            1913
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 2703843
+          },
+          "processor_enclosure_radius_upper_mm": 1745,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 200,
+        "profile_digest": "036896d02680a8a0a1778ba6f483718e5a857e47e734c99d567909c88ba24289"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2862,
+            2278,
+            2460,
+            2003
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 3127878
+          },
+          "processor_enclosure_radius_upper_mm": 1869,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 500,
+        "profile_digest": "d87f2611d3b810865ed7f27947d55ee4ef458c3a6f70ccec0eae00438f6a0588"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            3012,
+            2428,
+            2610,
+            2153
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 3870603
+          },
+          "processor_enclosure_radius_upper_mm": 2068,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 1000,
+        "profile_digest": "958112e5b74722eeff86a50854e579bd63a5dab8cb15c0af8cb755f532ad5da0"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            3162,
+            2578,
+            2760,
+            2303
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 4658328
+          },
+          "processor_enclosure_radius_upper_mm": 2259,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 1500,
+        "profile_digest": "8d4281be6e961fbb9a158d675efd4b624b98239924fa84a4a922f7945e70d782"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            3312,
+            2728,
+            2910,
+            2453
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 5491053
+          },
+          "processor_enclosure_radius_upper_mm": 2444,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 2000,
+        "profile_digest": "e9e548bf7c34d561e73a6c74e83bc91b1da031583a72beaf5d2172f80897f435"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            3612,
+            3028,
+            3210,
+            2752
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 29160507
+          },
+          "processor_enclosure_radius_upper_mm": 2801,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 3000,
+        "profile_digest": "5b19c45ed91cc250ab3dee1434a12875a19ae56982293c57ab4046d9d17aea92"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            4212,
+            3628,
+            3809,
+            3352
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 11428822
+          },
+          "processor_enclosure_radius_upper_mm": 3481,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 5000,
+        "profile_digest": "4609203c93dfbab26c19eb309abfed55947b2d3b18e3d66a924c16ab84f44e7c"
+      },
+      {
+        "clock_model": "constant",
+        "feasible_outside_responder_point_mm": [
+          4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            5711,
+            5127,
+            5308,
+            4851
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 2,
+            "numerator": 49838145
+          },
+          "processor_enclosure_radius_upper_mm": 5092,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 10000,
+        "profile_digest": "f3256562c15f0ed621663cb25ff23e10849c34b08b615f418ba19a88c9bd758e"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2772,
+            2188,
+            2370,
+            1913
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 2703843
+          },
+          "processor_enclosure_radius_upper_mm": 1745,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 0,
+        "profile_digest": "1aafe2102eec762a6f5856c57b5fb2611b9d22ac084dfff6206bd833271a2be5"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2787,
+            2203,
+            2385,
+            1928
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 2,
+            "numerator": 5546781
+          },
+          "processor_enclosure_radius_upper_mm": 1766,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 50,
+        "profile_digest": "1da850b038e7b11619ff2b27c8309485cf0f7bfdb3cc51ff14cdfe3cb7b0a70b"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2802,
+            2218,
+            2400,
+            1943
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 2843388
+          },
+          "processor_enclosure_radius_upper_mm": 1787,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 100,
+        "profile_digest": "aebf8a5543a7ffaa34e0983ae765cbc7ea988389857ba13b06f8a8e2117a86ab"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2832,
+            2248,
+            2430,
+            1973
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 2984733
+          },
+          "processor_enclosure_radius_upper_mm": 1828,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 200,
+        "profile_digest": "3167428c3fb455beef57119467e26fbacf76e41839fd4a27b7c1914e21e1ca11"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            2922,
+            2338,
+            2520,
+            2063
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 3419568
+          },
+          "processor_enclosure_radius_upper_mm": 1950,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 500,
+        "profile_digest": "c139a9b92f6623ac3ce29b5cb802e12d5c2c5976a09179119b3b2ea60929b3bf"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            3072,
+            2488,
+            2670,
+            2213
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 4180293
+          },
+          "processor_enclosure_radius_upper_mm": 2145,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 1000,
+        "profile_digest": "522b241104d8a5fb9f713785f508f954868fb0a1e2b31c169949938d706ac360"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            3222,
+            2638,
+            2820,
+            2363
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 4986018
+          },
+          "processor_enclosure_radius_upper_mm": 2333,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 1500,
+        "profile_digest": "4655fbe46d0a2ed813e21dae2ac972430d216786eca8960c104d3cae7bca4a8c"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            3372,
+            2788,
+            2970,
+            2513
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 5836743
+          },
+          "processor_enclosure_radius_upper_mm": 2516,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 2000,
+        "profile_digest": "8dbdb8d3869d278f1a3bf09d47a98fa1f2496f418c7e2d756d569c769237f87e"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            3672,
+            3088,
+            3270,
+            2812
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 30687147
+          },
+          "processor_enclosure_radius_upper_mm": 2870,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 3000,
+        "profile_digest": "7db49edd35db40eed45a95135b4b161ec02d68214e3ac13166ecbe0c086499c4"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": null,
+        "geometry": {
+          "bounds_mm": [
+            4272,
+            3688,
+            3869,
+            3412
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 11882452
+          },
+          "processor_enclosure_radius_upper_mm": 3548,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 5000,
+        "profile_digest": "b513d11c88da66bcddedb66d55c11642784020243235920058034f43839e86db"
+      },
+      {
+        "clock_model": "bounded-variation",
+        "feasible_outside_responder_point_mm": [
+          4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            5771,
+            5187,
+            5368,
+            4911
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 2,
+            "numerator": 51105165
+          },
+          "processor_enclosure_radius_upper_mm": 5155,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 10000,
+        "profile_digest": "786946df1622a8e9c157b8cf3b7861e6f2dbaecda89b7dec4cdb2baffcd8effb"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            26696,
+            26112,
+            26294,
+            25836
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 2742453867
+          },
+          "processor_enclosure_radius_upper_mm": 26285,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 0,
+        "profile_digest": "f52f16151dfd3f6d39e3ba194c1700ebee492da216d0011d595dc62dfc8888a3"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            26711,
+            26127,
+            26309,
+            25851
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 2745602907
+          },
+          "processor_enclosure_radius_upper_mm": 26300,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 50,
+        "profile_digest": "80dd01ee99073bc207adf4efcc5516fa888ad34030829675ddafe9106d7cb698"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            26726,
+            26142,
+            26324,
+            25866
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 2748753747
+          },
+          "processor_enclosure_radius_upper_mm": 26315,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 100,
+        "profile_digest": "c21bfc87c9c9a4b327ec2b70ffdb0f190abe2d32245c3729d1c41f5d8cec5921"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            26756,
+            26172,
+            26353,
+            25896
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 688752030
+          },
+          "processor_enclosure_radius_upper_mm": 26345,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 200,
+        "profile_digest": "3a0ed5f039ec4236c0d02f9bb6c882f6825093787111da06f14f0974705495c3"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            26846,
+            26262,
+            26443,
+            25986
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 693493095
+          },
+          "processor_enclosure_radius_upper_mm": 26435,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 500,
+        "profile_digest": "0bb6a23c73c16113046d4f55642c5c0fed35d086f0482d96af4d639eb87de754"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            26996,
+            26412,
+            26593,
+            26136
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 701430870
+          },
+          "processor_enclosure_radius_upper_mm": 26585,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 1000,
+        "profile_digest": "7a81189e57c4c94ffa4790cd01e071819ec66d36045d4f3121899944f289c605"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            27145,
+            26562,
+            26743,
+            26286
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 2837600289
+          },
+          "processor_enclosure_radius_upper_mm": 26735,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 1500,
+        "profile_digest": "defdbdef6af45938ccfae5c3793f08b8f0ddcf9507537a0d65c68f9866f10226"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            27295,
+            26711,
+            26893,
+            26436
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 2,
+            "numerator": 1434828833
+          },
+          "processor_enclosure_radius_upper_mm": 26885,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 2000,
+        "profile_digest": "f0c935182b45a77a99aefb80ba089831a2ea129a9b95689cea57185f4c7f7cae"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            27595,
+            27011,
+            27193,
+            26736
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 2,
+            "numerator": 1467209333
+          },
+          "processor_enclosure_radius_upper_mm": 27186,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 3000,
+        "profile_digest": "c7c21980354dd45fc8a3704410a6f3d1307503ba3b16e10ae90b74740c5c083b"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            28195,
+            27611,
+            27792,
+            27335
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 2,
+            "numerator": 1532995205
+          },
+          "processor_enclosure_radius_upper_mm": 27786,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 5000,
+        "profile_digest": "ac4524e8a7df1ca8eba7e51ede04d7cc5bace1ff78fbae2ef40bea599b32db61"
+      },
+      {
+        "clock_model": "independent",
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "geometry": {
+          "bounds_mm": [
+            29694,
+            29110,
+            29291,
+            28834
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 851888887
+          },
+          "processor_enclosure_radius_upper_mm": 29288,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "marker_allowance_ps": 10000,
+        "profile_digest": "17991f14110ddddd7d12e9ab95ddf8ddf700ebe1731facbc0d24f1245d7ff0de"
+      }
+    ],
+    "speed_sweep": [
+      {
+        "additional_horizon_ns": 162272744802,
+        "feasible_outside_responder_point_mm": null,
+        "forward_only_horizon_ns": 949328841227,
+        "geometry": {
+          "bounds_mm": [
+            3072,
+            2488,
+            2670,
+            2213
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 4180293
+          },
+          "processor_enclosure_radius_upper_mm": 2145,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "522b241104d8a5fb9f713785f508f954868fb0a1e2b31c169949938d706ac360",
+        "speed_mm_s": 0
+      },
+      {
+        "additional_horizon_ns": 162272744802,
+        "feasible_outside_responder_point_mm": null,
+        "forward_only_horizon_ns": 949328841227,
+        "geometry": {
+          "bounds_mm": [
+            3150,
+            2548,
+            2748,
+            2312
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 18379227
+          },
+          "processor_enclosure_radius_upper_mm": 2244,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "9ec88a98a3cbd2eef3cbddffe895c36516eb34010f5838e8183b8e094489fa6b",
+        "speed_mm_s": 1
+      },
+      {
+        "additional_horizon_ns": 162272744802,
+        "feasible_outside_responder_point_mm": null,
+        "forward_only_horizon_ns": 949328841227,
+        "geometry": {
+          "bounds_mm": [
+            3228,
+            2607,
+            2826,
+            2411
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 20083205
+          },
+          "processor_enclosure_radius_upper_mm": 2341,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "48b1cecd8b4d574f10aef5859f82575ee76a37ee103ac876fb18197ed76a5c45",
+        "speed_mm_s": 2
+      },
+      {
+        "additional_horizon_ns": 162272744802,
+        "feasible_outside_responder_point_mm": null,
+        "forward_only_horizon_ns": 949328841227,
+        "geometry": {
+          "bounds_mm": [
+            3461,
+            2786,
+            3059,
+            2708
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 25498637
+          },
+          "processor_enclosure_radius_upper_mm": 2625,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "065ec064946f2a6865f341c2b08012df870921dc3866d0219009c8e0c3ccf651",
+        "speed_mm_s": 5
+      },
+      {
+        "additional_horizon_ns": 82634138804,
+        "feasible_outside_responder_point_mm": null,
+        "forward_only_horizon_ns": 869690235229,
+        "geometry": {
+          "bounds_mm": [
+            3850,
+            3083,
+            3448,
+            3202
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "supported",
+          "inside_certificate_valid": true,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 1,
+            "numerator": 8884118
+          },
+          "processor_enclosure_radius_upper_mm": 3081,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "9fa5b03422af261fb92d97e8ab7edf2678ea2a46d4ff55fb5d5c886fe2e65303",
+        "speed_mm_s": 10
+      },
+      {
+        "additional_horizon_ns": 0,
+        "feasible_outside_responder_point_mm": null,
+        "forward_only_horizon_ns": 802242530251,
+        "geometry": {
+          "bounds_mm": [
+            4627,
+            3677,
+            4226,
+            4190
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 59412209
+          },
+          "processor_enclosure_radius_upper_mm": 3954,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "7c46cfc85a8f51d2056bc4fe85aee01ca03cdc6a28b143711519e3b5924dd806",
+        "speed_mm_s": 20
+      },
+      {
+        "additional_horizon_ns": 0,
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "forward_only_horizon_ns": 0,
+        "geometry": {
+          "bounds_mm": [
+            6958,
+            5459,
+            6560,
+            7155
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 161509645
+          },
+          "processor_enclosure_radius_upper_mm": 6455,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "e8f37db8df1dca93198d64488f2fe742f1b1b2ee4f3f01e5496aeffa10964f17",
+        "speed_mm_s": 50
+      },
+      {
+        "additional_horizon_ns": 0,
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "forward_only_horizon_ns": 0,
+        "geometry": {
+          "bounds_mm": [
+            10844,
+            8429,
+            10449,
+            12096
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 433202769
+          },
+          "processor_enclosure_radius_upper_mm": 10507,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "03e7780992be7fd4e7a8089e609f89768ac8f0d8e3ba3d007d011cdc19460f7f",
+        "speed_mm_s": 100
+      },
+      {
+        "additional_horizon_ns": 0,
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "forward_only_horizon_ns": 0,
+        "geometry": {
+          "bounds_mm": [
+            18615,
+            14369,
+            18228,
+            21979
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 2,
+            "numerator": 678695193
+          },
+          "processor_enclosure_radius_upper_mm": 18522,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "8ec944d5c7b1abf2eec8bc36c8a2992b3ef0151fbcaa81fa9ae0691102bb66eb",
+        "speed_mm_s": 200
+      },
+      {
+        "additional_horizon_ns": 0,
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "forward_only_horizon_ns": 0,
+        "geometry": {
+          "bounds_mm": [
+            41928,
+            32190,
+            41563,
+            51627
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 7176050957
+          },
+          "processor_enclosure_radius_upper_mm": 42456,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "56bf0df08f9acbddaa942324b7362f01141b81d7370535efab6de4d2a3ea7031",
+        "speed_mm_s": 500
+      },
+      {
+        "additional_horizon_ns": 0,
+        "feasible_outside_responder_point_mm": [
+          -4001,
+          0,
+          1130
+        ],
+        "forward_only_horizon_ns": 0,
+        "geometry": {
+          "bounds_mm": [
+            80784,
+            61892,
+            80456,
+            101040
+          ],
+          "contract_scope": "Conditional on the fixed, explicitly assumed laboratory RF, geometry, attachment and time contracts",
+          "disjoint_from_zone_certificate_valid": false,
+          "finding": "inconclusive",
+          "inside_certificate_valid": false,
+          "interval_runtime_ns": [
+            686699300327,
+            787056096425
+          ],
+          "maximum_observation_age_ns": 98826165263,
+          "nonempty_certificate_valid": true,
+          "outer_centre_mm": [
+            {
+              "denominator": 1,
+              "numerator": 58
+            },
+            {
+              "denominator": 1,
+              "numerator": -301
+            },
+            {
+              "denominator": 2,
+              "numerator": 1945
+            }
+          ],
+          "outer_radius_squared_mm": {
+            "denominator": 4,
+            "numerator": 27027991431
+          },
+          "processor_enclosure_radius_upper_mm": 82301,
+          "zone_id": "assumed-lab-installation-volume"
+        },
+        "profile_digest": "0d495548fc1edb8077d7a4097bc7af809fe99ec7329a555ef6f0d5d95623aefa",
+        "speed_mm_s": 1000
+      }
+    ],
+    "nearest_zone_face_mm": 3699.0
+  }
+}
